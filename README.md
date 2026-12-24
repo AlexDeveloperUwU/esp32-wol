@@ -19,3 +19,9 @@ When a command is received while in **Idle** mode, the LED will interrupt the he
 *   **1 Flash:** 📩 Message received (processing signature).
 *   **2 Flashes:** 📊 `STATUS` command valid. Ping response sent.
 *   **3 Flashes:** 🚀 `WAKE` command valid. Magic Packet sent to target.
+
+---
+
+<a href="https://github.com/AlexDeveloperUwU#ai-usage"><img src="https://raw.githubusercontent.com/AlexDeveloperUwU/alexdeveloperuwu/main/assets/ai/none.svg" alt="AI usage: None" width="360"/></a>
+
+No AI was involved in any part of this project.
